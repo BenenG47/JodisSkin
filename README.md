@@ -48,6 +48,8 @@ Copy `JodisSkin.pak` into the game's `TheKillingAntidote\Mods\` folder (the game
 
 Open AltUI's **Mods** tab, then **Jodi's Skin**. The **Now** line at the top says what the mod is doing. Every tab ends with **Reset this tab's sliders** and **Reset this tab (sliders and switches)**, and the first tab with **Reset ALL tabs**; with AltUI's "+" you can save any combination as your own preset tile.
 
+**Settings guide (PDF):** every tab explained, group by group - [JodisSkin_1.0_Settings_Guide.pdf](JodisSkin_1.0_Settings_Guide.pdf).
+
 ### Water on Jodi
 
 - **General:** **Wetness (%)** and **Sweat feed**; **Water on clothes** and **Water on hair** (off = no water on them at all, even in the rain); *Wet skin*; *Keep wetness between maps*; **Water strength** (all the water on her: beads, streams, rings, shine and drips - 0 % = none at all); *Getting wet* and *Drying time*; *Skin gloss in rain*.
